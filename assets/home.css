@@ -152,7 +152,7 @@
 
 @media (min-width: 1000px) {
   [data-page="home"] .h-hero { padding-block: 64px 12px; }
-  [data-page="home"] .h-hero-grid { grid-template-columns: minmax(0,1fr) minmax(0,1.1fr); grid-template-areas: "intro photo" "more photo"; column-gap: clamp(48px, 5vw, 84px); row-gap: 0; align-items: start; }
+  [data-page="home"] .h-hero-grid { grid-template-columns: minmax(0,1.13fr) minmax(0,.87fr); grid-template-areas: "intro photo" "more photo"; column-gap: clamp(48px, 5vw, 84px); row-gap: 0; align-items: start; }
   [data-page="home"] .h-hero-intro { align-self: end; }
   [data-page="home"] .h-title { font-size: clamp(2.6rem, .9rem + 3.6vw, 3.9rem); }
   [data-page="home"] .h-hero-more { padding-top: 22px; }
@@ -192,4 +192,24 @@
 @media (max-height: 520px) and (orientation: landscape) {
   [data-page="home"] .h-hero { padding-top: 22px; }
   [data-page="home"] .h-hero-photo { max-width: 520px; }
+}
+
+/* Ein kurzer Auftakt. Der frühere Rundgang ist jetzt Teil der Geschichte. */
+[data-page="home"] .h-hero { padding-bottom: clamp(46px, 7vw, 100px); }
+[data-page="home"] .h-hero-grid { max-width: 1080px; }
+[data-page="home"] .h-hero-intro { container-type: inline-size; }
+[data-page="home"] .h-hero .h-title span { overflow-wrap: anywhere; }
+@media (min-width: 1000px) {
+  [data-page="home"] .h-hero .h-title { font-size: min(3.9rem, 11.6cqi); }
+}
+[data-page="home"] .h-hero .h-sub { font-size: 1.08rem; color: var(--ink); }
+[data-page="home"] .h-hero-photo figcaption { gap: 0 6px; justify-content: center; }
+[data-page="home"] .h-hero-photo { max-width: 404px; }
+[data-page="home"] .old-stop { display: none; }
+[data-page="home"] .old-stop:target { display: inline-block; color: var(--berry); text-decoration: underline; }
+@media (max-width: 700px) {
+  [data-page="home"] .h-hero .h-title { font-size: clamp(1.86rem, 8.86vw, 3.45rem); }
+  [data-page="home"] .h-hero .h-lead { text-wrap: pretty; }
+  [data-page="home"] .h-hero-photo { max-width: 335px; }
+  [data-page="home"] .h-actions a { white-space: normal; }
 }
