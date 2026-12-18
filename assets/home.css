@@ -36,7 +36,8 @@
 [data-page="home"] .h-title { font-size: clamp(2.1rem, 1rem + 4.6vw, 3.6rem); line-height: 1.05; letter-spacing: -.035em; }
 [data-page="home"] .h-title span, [data-page="home"] .h-title em { display: block; }
 [data-page="home"] .h-lead { font-size: clamp(1.1rem, 1rem + .45vw, 1.3rem); line-height: 1.6; margin-top: 18px; max-width: 34ch; }
-[data-page="home"] .h-hero-photo img { aspect-ratio: 885 / 662; object-fit: cover; }
+[data-page="home"] .h-hero-photo { width: min(100%, 460px); justify-self: center; }
+[data-page="home"] .h-hero-photo img { height: auto; }
 [data-page="home"] .h-hero-photo figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; }
 [data-page="home"] .h-hero-photo figcaption .h-hand { font-size: 1.15rem; }
 [data-page="home"] .h-sub { color: var(--muted); font-size: 1rem; line-height: 1.75; max-width: 46ch; }
@@ -64,7 +65,7 @@
 [data-page="home"] .h-meaning { background: var(--soft); border-block: 1px solid #e6d2b3; padding-block: var(--h-gap); }
 [data-page="home"] .h-meaning-grid { display: grid; gap: 30px; align-items: center; }
 [data-page="home"] .h-meaning-photo { margin: 0; width: min(100%, 320px); justify-self: center; }
-[data-page="home"] .h-meaning-photo img { aspect-ratio: 431 / 575; object-fit: cover; }
+[data-page="home"] .h-meaning-photo img { height: auto; }
 [data-page="home"] .h-trio { margin-bottom: 20px; }
 [data-page="home"] .h-trio span, [data-page="home"] .h-trio em { display: block; }
 [data-page="home"] .h-meaning-text p:not(.lead):not(.h-kicker) { color: var(--muted); }
@@ -95,7 +96,7 @@
 [data-page="home"] .h-stop-krippe .h-stop-mark { background: var(--berry); border-color: var(--berry); color: #fffaf1; }
 [data-page="home"] .h-stop-krippe .h-stop-body { position: relative; background: var(--white); border: 1px solid var(--h-edge); border-radius: 10px; padding: 22px 20px; box-shadow: var(--h-shadow); }
 [data-page="home"] .h-krippe-star { position: absolute; top: 16px; right: 16px; width: 34px; color: #c99a5d; }
-[data-page="home"] .h-stop-krippe .h-stop-text { padding-right: 34px; }
+[data-page="home"] .h-stop-krippe .h-stop-text { min-width: 0; padding-right: 34px; overflow-wrap: anywhere; hyphens: auto; }
 
 /* Arbeit dahinter */
 [data-page="home"] .h-making { background: linear-gradient(#f4e6d0, #f8eddb); border-top: 1px solid #e6d2b3; padding-block: var(--h-gap); }
@@ -184,6 +185,8 @@
   [data-page="home"] .h-stop-mark { width: 32px; height: 32px; font-size: .95rem; }
   [data-page="home"] .h-stop::before { left: 15px; top: 38px; }
   [data-page="home"] .h-stop-krippe .h-stop-body { padding: 18px 16px; }
+  [data-page="home"] .h-stop-krippe .h-stop-text { padding-right: 0; }
+  [data-page="home"] .h-stop-krippe .h-hand { padding-right: 36px; }
 }
 
 @media (max-height: 520px) and (orientation: landscape) {
