@@ -170,3 +170,64 @@
   .photo-book .gallery-grid { gap: 22px; margin-top: 22px; }
   .photo-book .gallery-item { width: 100%; }
 }
+
+/* Ein Brief, sieben Fotogruppen und fünf Winter. */
+[data-page="home"] .motto {
+  color:var(--berry); font:italic clamp(1.15rem,1rem + .4vw,1.46rem)/1.45 Georgia,serif;
+  text-wrap:balance; margin:16px 0 26px;
+}
+[data-page="home"] .h-sub + .h-sub {margin-top:.75em}
+[data-page="home"] .signed {margin-top:16px; font:1.3rem/1.45 var(--hand);color:var(--berry)}
+[data-page="home"] .h-hero .h-hero-photo {align-self:center}
+.reading-section .original-note {margin-top:0}
+.preparations h2,.preparations figcaption,.afterword {
+  text-align:center;color:var(--berry);font:1.3rem/1.6 var(--hand);text-wrap:balance
+}
+.preparations h2 {margin:0}
+.strip {margin:40px auto 54px;max-width:800px}
+.strip:first-of-type {max-width:465px}
+.strip>div,.pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:center}
+.strip:first-of-type>div {grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.strip figcaption {margin-top:16px}
+.print {
+  display:block;position:relative;max-width:100%;width:fit-content;justify-self:center;
+  margin:auto;padding:7px;background:#fffbf2;border:1px solid #dac4a4;box-shadow:0 4px 17px #5433161a
+}
+.print img {display:block;width:auto;height:auto;max-width:100%;max-height:425px;object-fit:contain}
+.print:hover,.print:focus-visible {border-color:var(--berry)}
+.print .legend {display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:.95rem;padding:7px 3px 0;color:var(--ink)}
+.print .legend span[aria-hidden] {color:var(--berry);font-size:1.16rem}
+.strip .legend {position:absolute;bottom:7px;right:7px;background:#432412c9;padding:0 4px}
+.strip .legend span[aria-hidden] {color:white}
+.years,.spread {max-width:940px}
+.years article {scroll-margin-top:115px}
+.years article+article {border-top:1px dashed #baa17b;margin-top:40px;padding-top:40px}
+.years article>a,.leaf {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(20px,4vw,60px);align-items:center}
+.years article>a {text-decoration:none}
+.years img {max-height:300px;max-width:100%;width:auto;height:auto;justify-self:center;padding:7px;background:#fffbf2;box-shadow:0 4px 17px #54331622}
+.years h2 {margin:10px 0 15px;font-size:clamp(1.7rem,3vw,2.5rem)}
+.years .year,.turn {color:var(--berry);font-weight:600}
+.years a:hover .turn {text-decoration:underline}
+.leaf {grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);margin-bottom:18px}
+.spread nav {display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:16px}
+.spread .pair {margin:30px auto}
+@media(min-width:861px) and (max-width:1050px){
+  .site-header .header-inner {gap:12px;height:auto;min-height:90px}
+  .site-header nav {gap:10px}
+  .site-header nav>a {font-size:.8rem}
+}
+@media(max-width:700px){
+  [data-page="home"] .motto {margin-bottom:0}
+  [data-page="home"] .h-hero .h-hero-photo {max-width:260px}
+  .leaf,.years article>a,.pair {grid-template-columns:minmax(0,1fr)}
+  .years img {max-height:245px}
+  .years article+article {margin-top:28px;padding-top:28px}
+  .strip>div {gap:10px}
+  .strip:first-of-type>div {gap:4px}
+  .strip .print {padding:3px}
+  .strip .legend {bottom:3px;right:3px}
+  .strip {margin:28px auto 38px}
+  .preparations figcaption,.afterword {font-size:1.08rem}
+  .spread nav .text-link {font-size:.95rem}
+  .page-hero h1 {overflow-wrap:anywhere;hyphens:auto}
+}
